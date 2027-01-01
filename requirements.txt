@@ -1,0 +1,10 @@
+pandas
+openpyxl
+torch
+transformers>=4.46
+accelerate
+datasets
+rouge_score
+nltk
+sentencepiece
+streamlit
