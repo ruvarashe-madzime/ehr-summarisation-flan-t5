@@ -1,0 +1,9 @@
+# the dataset can't be shared, keep it out of the repo
+data/
+*.xlsx
+*.json
+
+model/
+results/
+__pycache__/
+.venv/
